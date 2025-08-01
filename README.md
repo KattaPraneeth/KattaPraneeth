@@ -36,7 +36,7 @@ Software Engineer with strong problem-solving skills and a passion for backend d
 - Project lifecycle management with status tracking (UPCOMING, IN_PROGRESS, COMPLETED).  
 - Includes authentication, input validation, logging, and global exception handling.
 
-### 🔹 DoS & DDoS Detection using Federated Learning *(Python, PyTorch)*  
+### 🔹 DoS & DDoS Detection using Federated Learning *(Python, Tensorflow)*  
 - Used **Autoencoders + GRU** in a federated setup with **Ring All-Reduce** aggregation.  
 - Trained and validated on CICIoMT2024 dataset.  
 - Achieved **>99% accuracy** in classifying attacks.
