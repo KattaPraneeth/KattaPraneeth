@@ -10,7 +10,7 @@ Software Engineer with strong problem-solving skills and a passion for backend d
 **Frameworks/Libraries:** Spring Boot, Django, React.js, Node.js, Express.js  
 **Databases:** PostgreSQL, MongoDB  
 **Tools & Platforms:** Git, GitHub, Docker, Kubernetes, Azure DevOps  
-**Concepts:** Data Structures, Algorithms, OOP, Operating Systems, DBMS, Computer Networks, Federated Learning, Machine Learning, Deep Learning, Natural Language Processing   
+**Concepts:** Data Structures, Algorithms, OOP, Operating Systems, DBMS, Computer Networks, Distributed systems, Microservices, RESTful APIs, Federated Learning, Machine Learning, Deep Learning, Natural Language Processing   
 
 ---
 
