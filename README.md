@@ -24,7 +24,7 @@ I'm a **Full Stack Developer at Zeta**, working with Vue.js, Java, Python, and c
 - Designed queue-based autoscaling for **Celery** workers on **Kubernetes** after evaluating HPA and KEDA.
 
 ### 🏢 Zeta (Directi) – Graduate Engineer
-**July 2025 – July 2026 | Bengaluru, India**
+**July 2025 – June 2026 | Bengaluru, India**
 - Owned the manual report generation frontend **end to end**, building reusable **Vue.js** components for dynamic parameters, output formats and a searchable run history.
 - Removed a release-blocking CORS dependency by moving downloads to a backend **signed-URL** flow.
 - Reduced cluster log volume and set up structured JSON logging with **Fluentd**.
