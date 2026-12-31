@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Praneeth Katta
+# 👋 Hey, I'm Praneeth
 
 I'm a **Full Stack Developer at Zeta**, working with Vue.js, Java, Python, and cloud technologies. Whether it's building features from scratch, optimising system performance, or solving complex engineering challenges, I enjoy making things work better at every layer of the stack.
 
